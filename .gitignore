@@ -1,0 +1,42 @@
+# Dependencias
+node_modules/
+
+# Build del frontend
+frontend/dist/
+
+# Base de datos local (se crea al iniciar el backend)
+backend/pos.db
+backend/pos.db-wal
+backend/pos.db-shm
+*.db-journal
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Caché y temporales
+.vite/
+.cache/
+*.tmp
+*.temp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Cobertura de tests
+coverage/
